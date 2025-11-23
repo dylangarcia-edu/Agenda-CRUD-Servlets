@@ -1,0 +1,13 @@
+CREATE DATABASE IF NOT EXISTS labpoo_db;
+
+USE labpoo_db;
+
+CREATE TABLE IF NOT EXISTS agenda (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    nombre VARCHAR(100) NOT NULL,
+    apellido VARCHAR(100),
+    email VARCHAR(100) UNIQUE,
+    telefono VARCHAR(20)
+);
+
+DESCRIBE agenda;
